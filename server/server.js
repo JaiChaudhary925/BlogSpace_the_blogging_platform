@@ -13,7 +13,7 @@ const app = express();
 app.use(cors({
   origin: [
     'http://localhost:5173',
-    'https://blogspace-group7.vercel.app'  // replace with your actual Vercel URL
+    'https://blog-space-the-blogging-platform.vercel.app'
   ],
   credentials: true
 }));
